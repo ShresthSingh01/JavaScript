@@ -35,8 +35,19 @@ console.log("Updated Country:", country);
 // Attempting to reassign const variable (will cause an error if uncommented)
  //pi = 3.14159;
  //console.log("Updated Pi:", pi);
-// Variable scope demonstration
-function variableScope() {
-    var localVar = "I am local to this function";}
-    console.log(localVar); // This will cause an error as localVar is not defined outside the function
-variableScope();
+
+//data types in javascript
+console.log("Data Types:");
+console.log("Type of firstName:", typeof firstName);
+console.log("Type of age:", typeof age);
+console.log("Type of isStudent:", typeof isStudent);
+console.log("Type of lastName:", typeof lastName);  
+console.log("Type of address:", typeof address);
+console.log("Type of city:", typeof city);
+console.log("Type of country:", typeof country);
+console.log("Type of pi:", typeof pi);
+
+// Demonstrating dynamic typing
+var dynamicVar = "I am a string";
+console.log("Dynamic Variable:", dynamicVar);
+console.log("Type of dynamicVar:", typeof dynamicVar);
