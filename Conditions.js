@@ -70,3 +70,32 @@ if (score >= 0 && score <= 100) {
 } else {
     console.log("Invalid score");
 }
+//logical operators in conditions
+var temperature = 25;
+if (temperature > 20 && temperature < 30) {
+    console.log("The weather is pleasant.");
+} else {
+    console.log("The weather is not pleasant.");
+}
+if (temperature < 0 || temperature > 35) {
+    console.log("Extreme weather conditions.");
+} else {
+    console.log("Normal weather conditions.");
+}   
+//ternary operator with logical operators
+var isRaining = false;
+var activity = (isRaining) ? "Stay indoors." : "Go for a walk.";
+console.log(activity);
+//complex condition with nested if and logical operators
+var hours = 14; 
+if (hours >= 0 && hours < 24) {
+    if (hours < 12) {
+        console.log("Good morning!");
+    } else if (hours < 18) {
+        console.log("Good afternoon!");
+    } else {
+        console.log("Good evening!");
+    }   
+} else {
+    console.log("Invalid time");
+}       
